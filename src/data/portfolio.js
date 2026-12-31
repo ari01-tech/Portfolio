@@ -132,7 +132,7 @@ export const projects = [
     ],
     tech: ["Python", "PyTorch", "Torchvision", "NumPy", "Matplotlib"],
     categories: ["AI & Machine Learning", "Computer Vision"],
-    image: null,
+    image: "images/projects/dryadd.png",
     repoUrl: "https://github.com/ari01-tech/DRYAD",
     demoUrl: null,
     icon: "CloudSun",
